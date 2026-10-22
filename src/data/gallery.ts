@@ -179,11 +179,11 @@ export const galleryImages: GalleryImage[] = [
     height: 1400,
   },
   {
-    src: '/images/cast/yunya-main.jpg',
-    alt: 'alouette のキャスト ゆにゃ。白いフリルの衣装',
+    src: '/images/cast/yunya-main-202610.jpg',
+    alt: 'alouette のキャスト ゆにゃ。白と黒のメイド衣装',
     category: 'キャスト',
-    width: 1477,
-    height: 1108,
+    width: 1111,
+    height: 1473,
   },
 
   // ── イメージイラスト（実際の店内写真ではありません） ──

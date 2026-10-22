@@ -149,9 +149,7 @@ export const casts: Cast[] = [
     name: 'ゆにゃ',
     nickname: 'ゆにゃちゃん',
     catchphrase: 'ちょっぴりクールなギャルメイド',
-    mainImage: '/images/cast/yunya-main.jpg',
-    // 横位置の写真のため、人物が中央に来るよう表示位置を調整
-    imagePosition: '62% 30%',
+    mainImage: '/images/cast/yunya-main-202610.jpg',
     gallery: [],
     birthday: '5月13日',
     favorites: ['カルパス'],
