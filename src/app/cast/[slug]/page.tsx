@@ -148,8 +148,9 @@ export default async function CastDetailPage({ params }: Params) {
                 </>
               ) : null}
 
+              {/* 当店はWEBフォームを設けていないため、電話とXのDMを案内するページへ */}
               <ActionLink href="/contact/" className="mt-9">
-                WEBで予約する
+                ご予約・お問い合わせ
               </ActionLink>
             </Reveal>
           </div>

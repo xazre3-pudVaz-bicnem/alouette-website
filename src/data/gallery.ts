@@ -185,6 +185,13 @@ export const galleryImages: GalleryImage[] = [
     width: 1111,
     height: 1473,
   },
+  {
+    src: '/images/cast/moka-main-202611.jpg',
+    alt: 'alouette のキャスト もか。赤と白のメイド衣装',
+    category: 'キャスト',
+    width: 720,
+    height: 1280,
+  },
 
   // ── イメージイラスト（実際の店内写真ではありません） ──
   {

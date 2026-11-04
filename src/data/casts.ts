@@ -182,6 +182,26 @@ export const casts: Cast[] = [
     isPublished: true,
     displayOrder: 6,
   },
+  {
+    slug: 'moka',
+    name: 'もか',
+    nickname: 'もかちゃん',
+    catchphrase: '癒し系の明るいキャスト',
+    mainImage: '/images/cast/moka-main-202611.jpg',
+    gallery: [],
+    // TODO(店舗): 誕生日・好きなもの・趣味・好きなドリンク・本人からのメッセージが
+    //             届いたら、ここに追記してください（空欄の項目は画面に出ません）。
+    birthday: '',
+    favorites: [],
+    hobbies: [],
+    favoriteDrink: '',
+    message: '',
+    instagram: '',
+    x: '',
+    tiktok: '',
+    isPublished: true,
+    displayOrder: 7,
+  },
 
   /* ─────────────────────────────────────────────────────────────
    * ▼ キャストを追加するときは、下の形をコピーして貼り付けてください。
