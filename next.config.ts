@@ -48,6 +48,11 @@ const nextConfig: NextConfig = {
     return [
       // 掲載を終えたイベント記事（店舗の指示で削除）はイベント一覧へ
       {
+        source: '/news/shifuku-day-202610',
+        destination: '/news/',
+        permanent: true,
+      },
+      {
         source: '/news/yui-birthday-2026',
         destination: '/news/',
         permanent: true,
