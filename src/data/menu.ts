@@ -140,11 +140,11 @@ export const champagnes: PriceItem[] = [
   { name: '天使のアスティ', price: 10000 },
   { name: 'アヤラ', price: 18000 },
   { name: 'モエシャンドン', price: 20000 },
-  { name: 'ノンアルシャンパン', price: 3500 },
+  { name: 'ノンアルシャンパン', price: 8000 },
 ];
 
 export const champagneMenuPoster = {
-  src: '/images/menu/poster-champagne.jpg',
+  src: '/images/menu/poster-champagne-202611.jpg',
   width: 1024,
   height: 1536,
 };
