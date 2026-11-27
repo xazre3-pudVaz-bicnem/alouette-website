@@ -186,7 +186,7 @@ export const casts: Cast[] = [
     slug: 'moka',
     name: 'もか',
     nickname: 'もかちゃん',
-    catchphrase: '癒し系の明るいキャスト',
+    catchphrase: '癒し系の明るいメイド',
     mainImage: '/images/cast/moka-main-202611.jpg',
     gallery: [],
     // TODO(店舗): 誕生日・好きなもの・趣味・好きなドリンク・本人からのメッセージが

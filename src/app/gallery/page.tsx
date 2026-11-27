@@ -4,8 +4,11 @@ import PageHeader from '@/components/layout/PageHeader';
 import Breadcrumbs from '@/components/layout/Breadcrumbs';
 import ContactCta from '@/components/common/ContactCta';
 import GalleryGrid from '@/components/gallery/GalleryGrid';
+import VideoList from '@/components/gallery/VideoList';
 import Reveal from '@/components/ui/Reveal';
+import SectionHeading from '@/components/ui/SectionHeading';
 import { galleryImages } from '@/data/gallery';
+import { shopVideos } from '@/data/videos';
 import { buildMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = buildMetadata({
@@ -29,6 +32,24 @@ export default function GalleryPage() {
       />
       <Breadcrumbs items={[{ name: '店内・ギャラリー', path: '/gallery/' }]} />
 
+      {shopVideos.length > 0 ? (
+        <section className="border-b border-rose/12 bg-shell py-12 md:py-16">
+          <div className="container-page">
+            <Reveal className="max-w-2xl">
+              <SectionHeading eyebrow="Movie">
+                動画で見るalouette
+              </SectionHeading>
+              <p className="mt-5 text-[0.9rem] leading-[2] text-ink-soft">
+                お店の雰囲気を動画でもご覧いただけます。再生ボタンを押すと音が出ますのでご注意ください。
+              </p>
+            </Reveal>
+            <Reveal className="mt-10" delay={80}>
+              <VideoList videos={shopVideos} />
+            </Reveal>
+          </div>
+        </section>
+      ) : null}
+
       <section className="bg-ivory py-12 md:py-16">
         <div className="container-page">
           <Reveal>
@@ -47,7 +68,7 @@ export default function GalleryPage() {
 
       <ContactCta
         heading="写真で気になったら、ぜひ実際に。"
-        lead="ご予約はお電話またはWEBフォームから承っています。"
+        lead="ご予約はお電話または公式XのDMから承っています。"
       />
     </>
   );
