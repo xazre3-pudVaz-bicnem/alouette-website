@@ -75,5 +75,5 @@ npm run typecheck && npm run lint
 ## 注意
 
 - 公開のドメインは `www.alouette0405.com`。apex（`alouette0405.com`）は www へ 308 で転送される。公開の確認は `COLUMN_PUBLIC_ORIGIN`（既定 `https://www.alouette0405.com`）で行う。
-- サイトの canonical と sitemap は、既存の設定どおり `siteConfig.url`（apex）を使う。www と apex のどちらに揃えるかは、施主の判断待ち（記事だけ別にしない）。
+- サイトの canonical・sitemap・robots・JSON-LD は `siteConfig.url`（src/config/site.ts）＝ https://www.alouette0405.com に揃えた（2026-12-08。apex からの 308 先と同じ host）。`npm run column:selftest` が host を確かめる。
 - 風営法まわり：18歳未満は入店できない旨を事実として書く。個人の名前・イベント・年齢や外見の話題・飲酒の強要につながる言い方は、検査で落とす。

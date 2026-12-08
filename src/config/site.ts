@@ -5,7 +5,7 @@
 
 export const siteConfig = {
   /** 本番ドメイン（www なしに統一。変更する場合はここだけ書き換える） */
-  url: 'https://alouette0405.com',
+  url: 'https://www.alouette0405.com',
   /** サイト名（ブラウザタブ・OGP・構造化データで使用） */
   name: 'alouette',
   nameJa: 'あるえっと',

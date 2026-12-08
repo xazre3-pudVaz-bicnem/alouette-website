@@ -10,6 +10,8 @@ import { titleSimilarity } from '../../src/lib/column/text';
 import { PAGE_TITLES } from '../../src/lib/column/generate/keywords';
 import { castNames, facts, factsById } from '../../src/lib/column/generate/facts';
 import { seasonOf } from '../../src/lib/column/generate/season-guard';
+import { siteConfig } from '../../src/config/site';
+import { blogConfig } from '../../src/lib/column/generate/config';
 import type { Article } from '../../src/lib/column/generate/schema';
 
 const good = JSON.parse(fs.readFileSync(new URL('./fixtures/good-article.json', import.meta.url), 'utf8')) as Article;
@@ -84,5 +86,8 @@ const want = Math.min(Math.round((max + 0.05) * 100) / 100, 0.5);
 console.log(`    固定ページの題名どうしの似かより最大 ${max.toFixed(2)} → しきい値 min(${max.toFixed(2)}+0.05, 0.5) = ${want}（設定 ${TITLE_DUP_THRESHOLD}）`);
 assert.ok(Math.abs(TITLE_DUP_THRESHOLD - want) < 0.001, 'しきい値は 最大+0.05（上限0.5）にそろえる');
 ok(`題名の似かより しきい値 ${TITLE_DUP_THRESHOLD}`);
+assert.equal(siteConfig.url, 'https://www.alouette0405.com', 'canonical の元の host は www（apex は 308 で www へ）');
+assert.equal(blogConfig.publicOrigin, siteConfig.url, '公開の確認の host も同じ');
+ok('canonical・sitemap・公開の確認の host は www.alouette0405.com');
 void BANNED; void factsById;
 console.log(`\n${n} 項目 すべて通りました`);
