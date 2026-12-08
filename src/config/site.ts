@@ -55,6 +55,7 @@ export const navigation = [
   { href: '/first-guide/', label: 'GUIDE', labelJa: '初めての方へ' },
   { href: '/gallery/', label: 'GALLERY', labelJa: '店内ギャラリー' },
   { href: '/news/', label: 'NEWS', labelJa: 'イベント・新着' },
+  { href: '/column/', label: 'COLUMN', labelJa: 'コラム' },
   { href: '/shop/', label: 'ACCESS', labelJa: 'アクセス' },
   { href: '/faq/', label: 'FAQ', labelJa: 'よくある質問' },
   { href: '/recruit/', label: 'RECRUIT', labelJa: '求人情報' },

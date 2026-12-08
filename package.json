@@ -6,16 +6,22 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "column:selftest": "tsx scripts/column/selftest.ts",
+    "column:e2e": "tsx scripts/column/e2e-blob.ts"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "1.6.0",
+    "@vercel/blob": "2.9.0",
     "gray-matter": "^4.0.3",
     "next": "16.3.0",
     "react": "19.2.8",
     "react-dom": "19.2.8",
     "remark": "^15.0.1",
     "remark-gfm": "^4.0.1",
-    "remark-html": "^16.0.1"
+    "remark-html": "^16.0.1",
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
@@ -25,6 +31,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.3.0",
     "tailwindcss": "^4",
+    "tsx": "4.23.15",
     "typescript": "^5"
   }
 }

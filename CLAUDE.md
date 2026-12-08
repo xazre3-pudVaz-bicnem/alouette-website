@@ -126,3 +126,11 @@
 - 日付は必ず `src/lib/date.ts` の JST ユーティリティを使う（サーバーがUTCでもズレないように）。
 - 個人情報を `console.log` に出さない。
 - 変更後は `npm run build` と `npm run lint` を通すこと。
+
+## 自動投稿（コラム）
+
+- `/column/` は毎日1本、Vercel Cron が自動で書く記事の置き場所（Vercel Blob・ISR）。`/news/` は店のお知らせ専用で、自動の記事は入れない。
+- 仕組み・検査・手で動かす／止める手順は `docs/BLOG_AUTOMATION.md`。コードは `src/lib/column/`（`generate/` が書く・検査する側）と `src/app/api/cron/daily-post/route.ts`。
+- 事実は `src/lib/column/generate/facts.ts` が `src/data/` から組む。**店のデータ（料金・営業時間・求人など）を変えたら、コラムの事実も同時に変わる**。確認できていない事柄は載せない（`unverified` は除外）。
+- キャスト個人・イベント・新しい料金の数字は書かせない。検査を緩めて本数を増やさない。
+- 変更後は `npm run typecheck`・`npm run lint`・`npm run column:selftest`・`npm run column:e2e` を通す。

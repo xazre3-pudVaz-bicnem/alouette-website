@@ -224,3 +224,29 @@ export const articleJsonLd = (args: {
   },
   inLanguage: 'ja',
 });
+
+/** BlogPosting（コラム記事。author・publisher は店舗。個人名は出さない） */
+export const columnPostJsonLd = (args: {
+  headline: string;
+  description: string;
+  datePublished: string;
+  dateModified?: string;
+  url: string;
+  image: string;
+}): Json => ({
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: args.headline,
+  description: args.description,
+  datePublished: args.datePublished,
+  dateModified: args.dateModified ?? args.datePublished,
+  mainEntityOfPage: { '@type': 'WebPage', '@id': args.url },
+  image: [args.image],
+  author: { '@type': 'Organization', name: store.name, url: siteConfig.url },
+  publisher: {
+    '@type': 'Organization',
+    name: store.name,
+    logo: { '@type': 'ImageObject', url: absoluteUrl(siteConfig.logo) },
+  },
+  inLanguage: 'ja',
+});
